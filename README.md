@@ -1,5 +1,10 @@
 # SolPulse Chronicle
 
+> **Live Demo:** https://solpulse-chronicle.netlify.app  
+> **Demo Video (YouTube):** https://youtu.be/pCCd64ubezY  
+> **Solana Actions Manifest:** https://solpulse-chronicle.netlify.app/actions.json
+
+
 **Solana Long-Tail Market Intelligence Desk, Launchpad Survival Study & Embeddable Charts for Writers**
 
 Built by [LessonF](https://github.com/lesson-f) for the **Superteam Earn × CoinGecko** *"Long Tail: Analytics, Data & Media with CoinGecko Data"* track.
