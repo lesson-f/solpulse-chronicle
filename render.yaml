@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: solpulse-chronicle
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: COINGECKO_API_TIER
+        value: public
+      - key: SOLANA_RPC_URL
+        value: https://api.mainnet-beta.solana.com
+      - key: COINGECKO_API_KEY
+        sync: false
